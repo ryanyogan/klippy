@@ -28,3 +28,12 @@ keeps notes in D1, reads links and sends reminders. It's built one lesson at a t
 ## Done means
 
 `pnpm typecheck` and `pnpm test` pass, and you've said what you ran and what you saw.
+
+<!-- skillify:start -->
+<!-- Managed by Skillify (https://skillify.yogan.dev/app/repos/ryanyogan/klippy). Run `node .skillify/cli.mjs sync` to update; edits between these markers are overwritten. -->
+
+## Agent skills
+
+No shared skills are assigned to this repository yet.
+
+<!-- skillify:end -->
